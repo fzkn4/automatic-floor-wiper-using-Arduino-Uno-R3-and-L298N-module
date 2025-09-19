@@ -125,24 +125,4 @@ Obstacle detected! Turning around...
 Distance: 42 cm
 ```
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## Acknowledgments
-
-- Arduino community for excellent documentation
-- HC-SR04 ultrasonic sensor library examples
-- L298N motor driver tutorials
-
----
-
 **Note**: This project is designed for educational purposes. Always ensure proper safety measures when working with motors and electrical components.
